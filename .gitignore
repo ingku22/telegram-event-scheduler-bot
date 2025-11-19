@@ -3,3 +3,4 @@ progress_notes.txt
 .DS_Store
 SECRET.py
 test.py
+__pycache__
