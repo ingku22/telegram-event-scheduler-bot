@@ -1,5 +1,6 @@
 import logging
 from eventHandler import EventScheduler, Event, Member
+from SECRET import TOKEN
 
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ReplyKeyboardMarkup, ReplyKeyboardRemove, Update
 from telegram.ext import (
@@ -375,7 +376,7 @@ async def eventDelete(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 def main() -> None:
     """Run the bot."""
     # Create the Application and pass it your bot's token.
-    application = Application.builder().token("8433500381:AAHNkFQHizOpNvGDZjf-jLE63EHeMkGWPVc").build()
+    application = Application.builder().token(TOKEN).build()
 
     # Add command handlers
     application.add_handler(CommandHandler("start", start)) # check authorization, create new session, 
